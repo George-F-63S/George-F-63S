@@ -6,7 +6,7 @@
 
 ---
 
-### [VocabMaster](https://github.com/George-F-63S/vocabmaster)
+### <img src="https://raw.githubusercontent.com/George-F-63S/vocabmaster/main/assets/icons/avatar-crest.png" width="28" height="28" align="absmiddle" alt="VocabMaster" /> &nbsp;[VocabMaster](https://github.com/George-F-63S/vocabmaster)
 
 An **Offline-First English Vocabulary & Spaced Repetition App** for Windows & Mobile.
 
