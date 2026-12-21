@@ -10,6 +10,6 @@
 
 An **Offline-First English Vocabulary & Spaced Repetition App** for Windows & Mobile.
 
-📱 **[Open Mobile / Web App](https://george-f-63s.github.io/vocabmaster/)** &nbsp;&nbsp;•&nbsp;&nbsp; 💻 **[Download Windows PC (v1.5.3)](https://github.com/George-F-63S/vocabmaster/releases/download/v1.5.3/VocabMaster-v1.5.3-Windows.zip)**
+📱 **[Open Mobile / Web App](https://george-f-63s.github.io/vocabmaster/)** &nbsp;&nbsp;•&nbsp;&nbsp; 💻 **[Download Windows PC (v1.5.5)](https://github.com/George-F-63S/vocabmaster/releases/download/v1.5.5/VocabMaster-v1.5.5-Windows.zip)**
 
 </div>
